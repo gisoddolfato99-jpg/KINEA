@@ -4,9 +4,6 @@ KINEA is a low-cost digital telerehabilitation platform designed to support post
 
 ## Architecture Overview
 
-- **KINEA CORE**: Biomechanical analysis and computer vision engine, including CAFRM for identifying potential compensatory movement patterns.
-- **KINEA ACCESS**: Accessible interfaces for patients (`KINEA Paciente`) and physiotherapists (`KINEA Profesional`) connected to a central platform.
-- **KINEA NEURO**: Brain pathway and neuron simulator for physicians and researchers (out of scope for the initial MVP).
 
 ## Clinical Boundaries
 
