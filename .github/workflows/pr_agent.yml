@@ -21,8 +21,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          config.model: "openrouter/z-ai/glm-5.3:free"
-          config.fallback_models: '["openrouter/recursive/flint-v1.1:free", "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"]'
+          config.model: "openrouter/recursive/flint-v1.1:free"
+          config.fallback_models: '["openrouter/free", "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free"]'
           github_action_config.auto_review: "true"
           github_action_config.auto_describe: "true"
-          github_action_config.auto_improve: "true"
+          github_action_config.auto_improve: "false"
