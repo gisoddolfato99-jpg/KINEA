@@ -7,14 +7,6 @@ KINEA is a low-cost digital telerehabilitation platform designed to support post
 
 ## Clinical Boundaries
 
-- KINEA does not provide automated diagnoses or autonomous clinical instructions.
-- The physiotherapist always makes the final clinical decision.
-- Only fictional or test data may be stored in this repository.
-
-## Team
-
-- **Harold**: Backend (`backend/`)
-- **Amanda**: Frontend (`frontend/`)
 - **Diego**: AI & Data (`ai-data/`)
 - **Yuming**: DevOps (`infra/`)
 
