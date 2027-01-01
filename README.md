@@ -1,6 +1,6 @@
 # KINEA
 
-KINEA is a low-cost digital telerehabilitation platform designed to support post stroke movement assessment and functional monitoring using a standard phone, tablet, or computer camera.
+KINEA is a low cost digital telerehabilitation platform designed to support post stroke movement assessment and functional monitoring using a standard phone, tablet, or computer camera.
 
 ## Architecture Overview
 
