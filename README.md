@@ -1,12 +1,12 @@
 # KINEA
 
-KINEA is a low-cost digital telerehabilitation platform designed to support post-stroke movement assessment and functional monitoring using a standard phone, tablet, or computer camera.
+KINEA is a low-cost digital telerehabilitation platform designed to support post stroke movement assessment and functional monitoring using a standard phone, tablet, or computer camera.
 
 ## Architecture Overview
 
 - **KINEA CORE**: Biomechanical analysis and computer vision engine, including CAFRM for identifying potential compensatory movement patterns.
 - **KINEA ACCESS**: Accessible interfaces for patients (`KINEA Paciente`) and physiotherapists (`KINEA Profesional`) connected to a central platform.
-- **KINEA NEURO**: Brain pathway and neuron simulator for physicians and researchers (out of scope for the initial MVP).
+- **KINEA NEURO**: Brain pathway and neuron simulator for physicians and researchers.
 
 ## Clinical Boundaries
 
@@ -25,13 +25,13 @@ KINEA is a low-cost digital telerehabilitation platform designed to support post
 
 ```text
 .
-├── ai-data/         # KINEA CORE / CAFRM and test datasets (Diego)
-├── backend/         # Central API, data models, and core services (Harold)
-├── docs/            # Project reference documents and planning
-├── frontend/        # KINEA Paciente and KINEA Profesional interfaces (Amanda)
-├── infra/           # Reproducible environments, CI/CD, and operations (Yuming)
-├── .env.example     # Environment variable template (no real secrets)
-├── .gitignore       # Ignored secrets, media, datasets, and temp files
-├── CONTRIBUTING.md  # Branching strategy and pull request workflow
+├── ai-data/         
+├── backend/         
+├── docs/            
+├── frontend/        
+├── infra/           
+├── .env.example    
+├── .gitignore      
+├── CONTRIBUTING.md  
 └── README.md
 ```
